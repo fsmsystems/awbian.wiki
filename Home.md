@@ -12,5 +12,7 @@ Copy next line in .xinitrc file. Where VGA1 and HDM1 are the displays showed by 
 # TIPS
 Problems with Oracle Java JDK??
 > apt-get install wmname
+
 > wmname LG3D
+
 > echo 'wmname LG3D &' >> .xinitrc
