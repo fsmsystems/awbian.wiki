@@ -1,7 +1,7 @@
 Welcome to the awbian wiki!
 
 
-# AutoRun:
+# AutoRun
 All autorun apps are launched by .xinitrc file
 > xscreensaver -nosplash &
 
