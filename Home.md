@@ -1,5 +1,4 @@
-Welcome to the awbian wiki!
-
+Welcome to the AWbian wiki!
 
 # AutoRun
 All autorun apps are launched by .xinitrc file
