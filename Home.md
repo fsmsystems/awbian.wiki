@@ -3,7 +3,7 @@ Welcome to the awbian wiki!
 
 # AutoRun:
 All autorun apps are launched by .xinitrc file
-xscreensaver -nosplash &
+> xscreensaver -nosplash &
 
 # Dual Screen
 Copy next line in .xinitrc file. Where VGA1 and HDM1 are the displays showed by xrandr
