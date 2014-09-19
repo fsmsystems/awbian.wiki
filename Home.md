@@ -1,1 +1,10 @@
 Welcome to the awbian wiki!
+
+
+AutoRun:
+All autorun apps are launched by .xinitrc file
+xscreensaver -nosplash &
+
+Dual Screen
+Copy next line in .xinitrc file. Where VGA1 and HDM1 are the displays showed by xrandr
+> xrandr --output VGA1 --mode 1280x1024 --output HDMI1 --mode 1280x1024 --right-of VGA1 &
