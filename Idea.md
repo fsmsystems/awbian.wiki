@@ -5,6 +5,7 @@ Welcome to the awbian
 *  configure iceweasel with java icedtea6 plugin --> Done
 
 *  See the errors with open-jdk6 javaws binary --> Done
+*  Bash version: 4.2+dfsg-0.1+deb7u3
 
 
 
