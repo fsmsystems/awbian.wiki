@@ -7,7 +7,4 @@ configure iceweasel with java icedtea6 plugin --> Done
 See the errors with open-jdk6 javaws binary --> Done
 
 
-"Instalar paquete firmware-iwlwifi i habilitar contrib non-free: https://wiki.debian.org/iwlwifi si no nay temas legales."
-
-
 
