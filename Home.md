@@ -1,5 +1,4 @@
-
-![AWbian key Bindings](http://awbian.com/wp-content/uploads/2014/09/awbiankeys.png)
+![AWbian key Bindings](http://awbian.com/wp-content/uploads/2014/09/awbiankeys1.png)
 
 # AutoRun
 All autorun apps are launched by .xinitrc file
