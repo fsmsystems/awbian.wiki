@@ -6,6 +6,7 @@ Welcome to the awbian
 
 *  See the errors with open-jdk6 javaws binary --> Done
 *  Bash version: 4.2+dfsg-0.1+deb7u3
+*  Add iputils-tracepath & hping3 
 
 
 
