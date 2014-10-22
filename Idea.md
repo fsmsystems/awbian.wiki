@@ -12,7 +12,7 @@ Welcome to the awbian
 
 * TMux --> Included
 
-* Nvidia nouveau support -> 
+* Nvidia nouveau support xserver-xorg-video-nouveau -> 
 
 
 
