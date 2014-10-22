@@ -10,7 +10,9 @@ Welcome to the awbian
 
 *  Add iputils-tracepath & hping3 & mtr --> Done
 
-* TMux??
+* TMux --> Included
+
+* Nvidia nouveau support -> 
 
 
 
